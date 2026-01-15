@@ -1,0 +1,8 @@
+{
+  "name": "VClip AI - Social Video Powerhouse",
+  "description": "An AI-powered video creation platform inspired by Opus Clip. Generate viral short-form content with automatic cuts, dynamic captions, and smart aspect ratio adaptation for TikTok, Instagram, and YouTube Shorts.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
